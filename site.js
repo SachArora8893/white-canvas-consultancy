@@ -42,38 +42,14 @@
     };
   });
   const records = matters.filter(m => m.visible);
-  const section = one('#experience');
-  for (const [i, category] of [...new Set(records.map(m => m.category))].entries()) {
-    const group = document.createElement('details');
-    group.open = i === 0;
-    group.innerHTML = `<summary>${esc(category)}</summary>` + records.filter(m => m.category === category).map(m =>
-      `<article id="${m.id}" tabindex="-1"><h3><i class="mark ${m.attribution.startsWith('Prior')?'prior':''}"></i>${esc(m.title)}<span class="sr">, ${esc(m.attribution)}</span></h3><p>${esc(m.detail)}</p></article>`
-    ).join('');
-    section.append(group);
-  }
-  function reveal() {
-    const target = document.getElementById(location.hash.slice(1));
-    if(!target || !section.contains(target)) return;
-    const group = target.closest('details');
-    if(group) group.open = true;
-    target.focus({preventScroll:true});
-    target.scrollIntoView({block:'start',behavior:'instant'});
-  }
-  window.addEventListener('hashchange',reveal);
-  window.addEventListener('load',reveal);
   const rail = one('#rail'), toggle = one('#toggle');
   const track = document.createElement('div');
   track.innerHTML = records.filter(m => m.tickerPosition).sort((a,b)=>a.tickerPosition-b.tickerPosition).map(m =>
-    `<a href="#${m.id}"><strong>${esc(m.headline)}</strong><span>${esc(m.description)}</span><small>${m.attribution.startsWith('Prior')?'Prior firm':'White Canvas'}</small></a>`
+    `<div class="matter"><strong>${esc(m.headline)}</strong><span>${esc(m.description)}</span><small>${m.attribution.startsWith('Prior')?'Prior firm':'White Canvas'}</small></div>`
   ).join('');
   const duplicate = track.cloneNode(true);
   duplicate.setAttribute('aria-hidden','true');
-  duplicate.querySelectorAll('a').forEach(a => a.tabIndex = -1);
   rail.append(track, duplicate);
-  rail.onclick = e => {
-    const a = e.target.closest('a');
-    if(a && a.hash === location.hash) { e.preventDefault(); reveal(); }
-  };
   const motion = matchMedia('(prefers-reduced-motion: reduce)');
   let paused = false, touching = false, last = 0, remainder = 0;
   function state() {
