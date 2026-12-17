@@ -102,7 +102,14 @@ const editions = [
     "slug": "december-2026",
     "pdf": "/assets/clean-slate/clean-slate-december-2026.pdf",
     "cover": "/assets/clean-slate/clean-slate-december-2026.jpg",
-    "available": true
+    "available": true,
+    "contents": [
+      "Buying, leasing or renting GPUs and financing through GIFT City",
+      "Investor vetoes, knowledge clauses and diligence findings",
+      "GIFT City listings and valuation reports",
+      "Energy storage proposals, renewable bids and offshore KYC",
+      "Meet Dishi Bhomawat, Founder and Senior Legal Counsel"
+    ]
   },
   {
     "date": "2026-11-01",
@@ -117,6 +124,13 @@ const editions = [
     "slug": "november-2026",
     "pdf": "/assets/clean-slate/clean-slate-november-2026.pdf",
     "cover": "/assets/clean-slate/clean-slate-november-2026.jpg",
-    "available": true
+    "available": true,
+    "contents": [
+      "The RBI draft and foreign investment in Indian companies",
+      "Liquidation preferences, shadow equity and data protection checks",
+      "E-commerce exports and angel fund investors",
+      "Investor accreditation and power-sector cybersecurity",
+      "Meet Dishi Bhomawat, Founder and Senior Legal Counsel"
+    ]
   }
 ];
