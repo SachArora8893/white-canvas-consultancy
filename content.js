@@ -62,6 +62,30 @@ const matters = [
     "description": "Growth investment in critical minerals",
     "tickerPosition": 8,
     "visible": true
+  },
+  {
+    "id": "seed",
+    "attribution": "White Canvas mandate",
+    "headline": "Seed round",
+    "description": "Funding for a technology startup",
+    "tickerPosition": 9,
+    "visible": true
+  },
+  {
+    "id": "fund-exit",
+    "attribution": "Prior firm experience",
+    "headline": "Joint venture exit",
+    "description": "Investment fund",
+    "tickerPosition": 10,
+    "visible": true
+  },
+  {
+    "id": "offshore",
+    "attribution": "White Canvas mandate",
+    "headline": "US$20 million",
+    "description": "Offshore investment structuring for a family office",
+    "tickerPosition": 11,
+    "visible": true
   }
 ];
 const editions = [
