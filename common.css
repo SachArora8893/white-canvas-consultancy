@@ -132,3 +132,9 @@ header .navlinks{gap:clamp(12px,1.55vw,28px)}
  .ribbon .bar{padding-bottom:5px}
  #rail{margin-top:13px}
 }
+.archive .inside{margin:0 0 42px}
+.archive .inside h2{font:400 clamp(30px,4vw,48px)/1.05 var(--serif);margin:0 0 24px;letter-spacing:-.04em}
+.archive .inside ol{padding:0;margin:0;list-style:none;border-top:var(--rule)}
+.archive .inside a{display:grid;grid-template-columns:clamp(64px,9vw,114px) 1fr;align-items:baseline;line-height:1.35;font-size:clamp(16px,1.5vw,20px);font-family:var(--serif);padding:15px 0;border-bottom:var(--rule)}
+.archive .inside a span{font:12px var(--sans);color:var(--accent)}
+.archive .inside a:hover{color:var(--accent)}
