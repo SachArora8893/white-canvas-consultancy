@@ -1,0 +1,111 @@
+@font-face{
+ font-family:"Cormorant Garamond";
+ src:url("/fonts/cormorant-garamond-regular.woff") format("woff");
+ font-weight:400;
+ font-style:normal;
+ font-display:swap;
+}
+:root,.archive{--ink:#191d21;--paper:#f2e7dc;--paper2:#e0c99c;--white:#fbf5ec;--gold2:#e0c99c;--gold:#997439;--serif:"Baskerville","Times New Roman",serif;--accent:#864129}
+.loader,.progress,.statement,.contact-bg,.hero-proof,.hero-line,.services:before,.visual-main:before,.visual-side:before,.visual-side:after,.founder:after,.portrait:before,.kicker:before{display:none}
+header,header.scrolled{background:var(--ink);color:var(--paper);padding:13px 0;border:0}
+header.scrolled .btn.light,header .btn.light{color:var(--gold2);border:none;padding:0;min-height:36px}
+.brand img{box-shadow:none;width:39px;height:39px}
+.brand span{font:21px var(--serif);letter-spacing:-.04em}
+header .navlinks{font:16px var(--serif)}
+.nav .share{font:italic 15px var(--serif);text-transform:none;letter-spacing:0;border:none}
+.hero{display:block;min-height:auto;padding:80px 0 38px;background:var(--ink);color:#fff8ed;text-align:center;--diameter:clamp(164px,14.5vw,216px)}
+.hero-grid{display:block;border-top:1px solid #dfc69655;padding-top:56px}
+.folio{position:absolute;top:0;left:0;width:100%;display:flex;justify-content:space-between;align-items:center;padding:11px 0;color:var(--gold2);font:12px var(--serif);letter-spacing:.17em;text-transform:uppercase}
+.hero .identity{justify-content:center;gap:clamp(30px,3.4vw,64px)}
+.hero .masthead{width:auto;font:400 clamp(88px,9.15vw,150px)/.88 var(--serif);letter-spacing:-.066em;white-space:nowrap}
+.hero .masthead span{font:400 .157em/1.2 var(--serif);letter-spacing:.48em;padding-left:.48em;margin-top:1.18em}
+.hero .motto{margin:26px 0 clamp(32px,2.8vw,46px)}
+.hero-sub{margin:0 auto;max-width:44em;font:400 clamp(18px,1.38vw,21px)/1.42 "Cormorant Garamond","Times New Roman",serif;color:#f6eee1;text-wrap:balance}
+@media(min-width:981px){.hero-sub span{display:block}}
+@media(max-width:980px){.hero-sub{max-width:700px}}
+.hero-actions{justify-content:center;gap:32px;margin-top:18px}
+.hero-actions .btn,.hero-actions .btn:hover{font:17px/1.6 var(--serif);color:var(--gold2);background:none;padding:0;min-height:38px;border:0;border-bottom:1px solid #dfc69688;letter-spacing:0;text-transform:none;transform:none}
+.ribbon{--drawing:#85351f;--caption:#62533b;--divider:#a18a5e;--headline:#191d21;background:var(--paper2)}
+.ribbon .bar{border-bottom-color:#594b32}
+#rail span{font:17px/1.2 var(--serif)}
+@media(max-width:980px){
+ .hero{--diameter:clamp(132px,17vw,164px)}
+ .hero .masthead{font-size:10.3vw}
+ .hero .identity{gap:3vw}
+}
+@media(max-width:650px){
+ .hero{--diameter:clamp(100px,30vw,142px)}
+ .hero .identity{flex-direction:column;gap:16px}
+ .hero .masthead{font-size:15.2vw}
+ .hero .masthead span{font-size:clamp(11px,2.6vw,15px);margin-top:1em}
+ .hero .motto{margin:20px 0 26px}
+ #rail span{font-size:15px}
+}
+.kicker,.issue small{font:normal 12px var(--sans);letter-spacing:.14em;text-transform:uppercase;color:#893925}
+.services,.mandates,.founder,#latest{padding:80px 0}
+h2{letter-spacing:-.05em}
+.heading-grid{gap:5vw;margin-bottom:34px}
+.heading-grid p,.founder-copy p,.step p,.issue p,.visual-copy p,.contact p{font:19px/1.48 var(--serif)}
+.service-grid,.mandate-grid{display:block;border:0;border-top:3px double var(--ink)}
+.service,.mandate{display:grid;grid-template-columns:7% 39% 1fr 5%;align-items:center;background:none;min-height:0;padding:22px 0;gap:0;border:0;border-bottom:var(--rule)}
+.service:hover,.mandate:hover{background:none;transform:none;box-shadow:none}
+.service .num,.service h3,.service p,.service .open{margin:0;position:static;transform:none;font:17px/1.4 var(--serif)}
+.service .num,.service .open{color:#963927}
+.service h3{font-size:clamp(25px,2.6vw,41px);line-height:1.02;padding-right:12px}
+.service .open{text-align:right;font-size:26px}
+.service:hover h3{font-style:italic}
+.mandate{grid-template-columns:1fr auto;font:24px var(--serif)}
+.visual-main,.process,.contact,.founder{background:var(--ink);color:var(--paper)}
+.visual-side{background:var(--paper2)}
+.founder{--rule:1px solid #dfc69655;--accent:#e0c99c}
+.founder-copy p,.step p,.founder-copy .kicker,.process .kicker,.visual-main .kicker,.visual-copy p{color:var(--paper)}
+.founder-copy h2 span{color:var(--gold2)}
+.founder-grid{align-items:start;grid-template-columns:34% 1fr;gap:7%}
+.portrait{padding:0}
+.portrait img{box-shadow:none}
+.steps,.step{border:0;border-top:1px solid #dfc69666}
+.step .n{margin-bottom:18px;font-size:32px}
+#latest{background:var(--paper)}
+.archive main>h1{border-bottom:4px double;padding-bottom:18px}
+.archive .issue,.issue{border-color:#191d2180}
+.archive .issue img,.issue img{box-shadow:none;border:1px solid #191d2140}
+.word,footer{background:#dfc89c;color:var(--ink)}
+.word{text-align:center;padding:55px 0 35px}
+.word div{font:clamp(90px,14vw,225px)/.76 var(--serif);letter-spacing:-.072em}
+.word small{display:block;font:clamp(16px,2vw,34px) var(--serif);letter-spacing:.38em;text-transform:uppercase;margin-top:24px;padding-left:.38em}
+.closing+footer .footer-row{border-top:1px solid #191d2160;padding-top:14px;justify-content:center}
+.closing+footer .footer-links{justify-content:center;gap:clamp(14px,3vw,44px);font:400 clamp(14px,1.14vw,17px)/1.35 var(--serif)}
+.closing+footer .footer-links a{padding:6px 0}
+.closing+footer .footer-links a:hover{text-decoration:underline;text-underline-offset:4px}
+.closing+footer .credits{border:0;margin-top:8px;padding-top:4px}
+footer :is(a,span,p,.legal,.footer-links){color:var(--ink)}
+@media(max-width:980px){
+ .founder-grid{grid-template-columns:1fr;gap:24px}
+ .portrait{max-width:350px}
+ .folio{font-size:10px}
+ .service{grid-template-columns:9% 40% 1fr 5%}
+ .hero-grid{padding-top:48px}
+}
+@media(max-width:650px){
+ .brand span{display:block;font-size:18px}
+ .container{width:90%}
+ .hero{padding:70px 0 36px}
+ .hero-sub{font-size:17px;line-height:1.36}
+ .folio{justify-content:center;font-size:9px;letter-spacing:.11em}
+ .folio a{display:none}
+ .hero-actions{gap:16px}
+ .hero-actions .btn{font-size:15px;gap:4px}
+ .hero-actions .btn:after{font-size:13px}
+ .service{grid-template-columns:11% 1fr 8%;row-gap:9px}
+ .service p{grid-column:2}
+ .service .open{grid-area:1/3}
+ .services,.mandates,.founder,#latest{padding:50px 0}
+ .step{padding:24px 0;min-height:0}
+}
+@media(min-width:981px) and (max-height:820px){
+ .hero{--diameter:clamp(156px,22vh,180px);padding:79px 0 26px}
+ .hero-grid{padding-top:46px}
+ .hero .masthead{font-size:min(9.15vw,14.7vh)}
+ .hero .motto{margin:18px 0 34px}
+ .hero-actions{margin-top:12px}
+}
