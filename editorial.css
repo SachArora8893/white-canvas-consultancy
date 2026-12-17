@@ -18,7 +18,7 @@ header .navlinks{font:16px var(--serif)}
 .hero-actions .btn,.hero-actions .btn:hover{font:17px/1.6 var(--serif);color:var(--gold2);background:none;padding:0;min-height:38px;border:0;border-bottom:1px solid #dfc69688;letter-spacing:0;text-transform:none;transform:none}
 .ribbon{background:var(--paper2)}
 .bar{border-bottom:1px solid #191d2166;padding-bottom:4px}
-#rail a{border-color:#191d2155}
+#rail .matter{border-color:#191d2155}
 #rail small{color:#524730}
 #rail strong{font-size:25px}
 #rail span{font:16px var(--serif)}
@@ -26,7 +26,7 @@ header .navlinks{font:16px var(--serif)}
 .services,.mandates,.founder,#latest{padding:80px 0}
 h2{letter-spacing:-.05em}
 .heading-grid{gap:5vw;margin-bottom:34px}
-.heading-grid p,.founder-copy>p,.step p,.issue p,details article p,.visual-copy p,.contact p{font:19px/1.48 var(--serif)}
+.heading-grid p,.founder-copy>p,.step p,.issue p,.visual-copy p,.contact p{font:19px/1.48 var(--serif)}
 .service-grid,.mandate-grid{display:block;border:0;border-top:3px double var(--ink)}
 .service,.mandate{display:grid;grid-template-columns:7% 39% 1fr 5%;align-items:center;background:none;min-height:0;padding:22px 0;gap:0;border:0;border-bottom:var(--rule)}
 .service:hover,.mandate:hover{background:none;transform:none;box-shadow:none}
@@ -44,7 +44,6 @@ h2{letter-spacing:-.05em}
 .founder-grid{align-items:start;grid-template-columns:34% 1fr;gap:7%}
 .portrait{padding:0}
 .portrait img{box-shadow:none}
-.mark.prior{border-color:var(--paper)}
 .steps,.step{border:0;border-top:1px solid #dfc69666}
 .step .n{margin-bottom:18px;font-size:32px}
 #latest{background:var(--paper)}
@@ -80,5 +79,4 @@ footer :is(a,span,p,.legal,.footer-links){color:var(--ink)}
  .service .open{grid-area:1/3}
  .services,.mandates,.founder,#latest{padding:50px 0}
  .step{padding:24px 0;min-height:0}
- .key{font-size:11px}
 }
