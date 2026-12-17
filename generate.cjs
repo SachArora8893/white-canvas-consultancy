@@ -17,7 +17,7 @@ for(const issue of [null,...issues]){
 ${home.includes('editorial.css')?'<link rel="stylesheet" href="/editorial.css">':''}
 <script defer src="/content.js"></script><script defer src="/site.js"></script></head>
 <body class="archive"><header><div class="container nav">${brand}
-<nav class="navlinks" id="navigation" aria-label="Primary navigation"><a href="/#services">Services</a><a href="/#about">About Us</a><a href="/#process">How we work</a><a href="/clean-slate">Clean Slate</a><a href="/#contact">Discuss a mandate</a></nav>
+<nav class="navlinks" id="navigation" aria-label="Primary navigation"><a href="/#about">About Us</a><a href="/#services">Services</a><a href="/#process">How we work</a><a href="/clean-slate">Clean Slate</a><a href="/#contact">Discuss a mandate</a></nav>
 <button id="menu" class="menu" aria-controls="navigation" aria-expanded="false" aria-label="Open menu">☰</button></div></header>
 <main class="container">${issue?'<a class="under" href="/clean-slate">← View all editions</a>':'<h1>Clean Slate</h1><p>'+subtitle+'</p>'}
 <div id="issues" data-slug="${issue?.slug||''}"></div><a class="under" href="/">White Canvas Consultancy</a></main></body></html>`);
