@@ -6,22 +6,32 @@ header.scrolled .btn.light,header .btn.light{color:var(--gold2);border:none;padd
 .brand span{font:21px var(--serif);letter-spacing:-.04em}
 header .navlinks{font:16px var(--serif)}
 .nav .share{font:italic 15px var(--serif);text-transform:none;letter-spacing:0;border:none}
-.hero{display:block;min-height:auto;padding:78px 0 52px;background:var(--ink);color:#fff8ed;text-align:center}
-.hero-grid{display:block;border-top:1px solid #dfc69655;padding-top:26px}
+.hero{display:block;min-height:auto;padding:80px 0 38px;background:var(--ink);color:#fff8ed;text-align:center;--diameter:clamp(164px,14.5vw,216px)}
+.hero-grid{display:block;border-top:1px solid #dfc69655;padding-top:56px}
 .folio{position:absolute;top:0;left:0;width:100%;display:flex;justify-content:space-between;align-items:center;padding:11px 0;color:var(--gold2);font:12px var(--serif);letter-spacing:.17em;text-transform:uppercase}
-.seal{display:inline-block;margin:9px 0 0}
-.seal img{width:clamp(78px,7vw,118px);border-radius:50%}
-.hero h1{max-width:none;margin:15px auto 22px;font-size:clamp(64px,7.4vw,130px);letter-spacing:-.055em;line-height:.91}
-.hero h1 em{display:block;font-weight:400;color:var(--gold2)}
-.hero-sub{margin:auto;max-width:705px;font:clamp(18px,1.5vw,23px)/1.43 var(--serif);color:#f4e9dc}
-.hero-actions{justify-content:center;gap:32px;margin-top:22px}
+.hero .identity{justify-content:center;gap:clamp(30px,3.4vw,64px)}
+.hero .masthead{width:auto;font:400 clamp(88px,9.15vw,150px)/.88 var(--serif);letter-spacing:-.066em;white-space:nowrap}
+.hero .masthead span{font:400 .157em/1.2 var(--serif);letter-spacing:.48em;padding-left:.48em;margin-top:1.18em}
+.hero .motto{margin:26px 0 15px}
+.hero-sub{margin:auto;max-width:700px;font:clamp(18px,1.38vw,21px)/1.42 var(--serif);color:#eee5d8}
+.hero-actions{justify-content:center;gap:32px;margin-top:18px}
 .hero-actions .btn,.hero-actions .btn:hover{font:17px/1.6 var(--serif);color:var(--gold2);background:none;padding:0;min-height:38px;border:0;border-bottom:1px solid #dfc69688;letter-spacing:0;text-transform:none;transform:none}
-.ribbon{background:var(--paper2)}
-.bar{border-bottom:1px solid #191d2166;padding-bottom:4px}
-#rail .matter{border-color:#191d2155}
-#rail small{color:#524730}
-#rail strong{font-size:25px}
-#rail span{font:16px var(--serif)}
+.ribbon{--drawing:#85351f;--caption:#62533b;--divider:#a18a5e;--headline:#191d21;background:var(--paper2)}
+.ribbon .bar{border-bottom-color:#594b32}
+#rail span{font:17px/1.2 var(--serif)}
+@media(max-width:980px){
+ .hero{--diameter:clamp(132px,17vw,164px)}
+ .hero .masthead{font-size:10.3vw}
+ .hero .identity{gap:3vw}
+}
+@media(max-width:650px){
+ .hero{--diameter:clamp(100px,30vw,142px)}
+ .hero .identity{flex-direction:column;gap:16px}
+ .hero .masthead{font-size:15.2vw}
+ .hero .masthead span{font-size:clamp(11px,2.6vw,15px);margin-top:1em}
+ .hero .motto{margin:20px 0 12px}
+ #rail span{font-size:15px}
+}
 .kicker,.issue small{font:normal 12px var(--sans);letter-spacing:.14em;text-transform:uppercase;color:#893925}
 .services,.mandates,.founder,#latest{padding:80px 0}
 h2{letter-spacing:-.05em}
@@ -61,14 +71,13 @@ footer :is(a,span,p,.legal,.footer-links){color:var(--ink)}
  .portrait{max-width:350px}
  .folio{font-size:10px}
  .service{grid-template-columns:9% 40% 1fr 5%}
- .hero-grid{padding-top:36px}
+ .hero-grid{padding-top:48px}
 }
 @media(max-width:650px){
  .brand span{display:block;font-size:18px}
  .container{width:90%}
  .hero{padding:70px 0 36px}
- .hero h1{font-size:10.25vw;line-height:1.01;margin:18px 0}
- .hero-sub{font-size:18px}
+ .hero-sub{font-size:17px;line-height:1.36}
  .folio{justify-content:center;font-size:9px;letter-spacing:.11em}
  .folio a{display:none}
  .hero-actions{gap:16px}
@@ -79,4 +88,11 @@ footer :is(a,span,p,.legal,.footer-links){color:var(--ink)}
  .service .open{grid-area:1/3}
  .services,.mandates,.founder,#latest{padding:50px 0}
  .step{padding:24px 0;min-height:0}
+}
+@media(min-width:981px) and (max-height:820px){
+ .hero{--diameter:clamp(156px,22vh,180px);padding:79px 0 26px}
+ .hero-grid{padding-top:46px}
+ .hero .masthead{font-size:min(9.15vw,14.7vh)}
+ .hero .motto{margin:18px 0 12px}
+ .hero-actions{margin-top:12px}
 }
