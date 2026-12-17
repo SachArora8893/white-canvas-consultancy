@@ -90,14 +90,13 @@ main .founder-copy p+p,#career p:first-child{margin-top:12px}
 #contact .form textarea{min-height:62px}
 #contact .form-note{font:12px/1.4 var(--sans);color:#50483e;margin:9px 0 0}
 #contact .form .btn{min-height:44px}
-.word.closing{padding:26px 0 0}
+.word.closing{padding:36px 0 clamp(54px,5.2vw,88px)}
 .word.closing div{font:400 clamp(58px,7.5vw,118px)/.93 var(--serif);letter-spacing:-.059em}
 .word.closing small{font-size:clamp(12px,1.2vw,20px);margin-top:12px}
-footer{padding:22px 0}
+footer{padding:0 0 24px}
 footer .credits{margin-top:14px;padding-top:12px;font-size:11px;color:#ccc7be}
-footer .footer-brand img{width:40px;height:40px}
 .closing+footer .credits{color:var(--ink)}
-.closing+footer .container{padding-top:16px}
+.closing+footer .container{padding-top:0}
 @media(min-width:761px) and (max-width:1010px){
  main .founder-grid{grid-template-columns:32% minmax(0,1fr);gap:5%}
  main .heading-grid{grid-template-columns:1.2fr 1fr;gap:5%}
@@ -166,13 +165,12 @@ footer .footer-brand img{width:40px;height:40px}
  #contact .form{margin-top:14px;padding:18px}
  #contact .form-row{grid-template-columns:minmax(0,1fr);gap:0}
  #contact .form :is(input,textarea,select){font-size:16px}
- .word.closing{padding-top:22px}
+ .word.closing{padding:30px 0 42px}
  .word.closing div{font-size:13.5vw}
  .word.closing small{font-size:11px;margin-top:8px}
  footer .footer-row,footer .credits{gap:10px}
  footer .footer-links{gap:14px}
  footer .credits{flex-direction:column;font-size:10px}
- .closing+footer .footer-brand{display:none}
  .closing+footer .footer-row{justify-content:center;align-items:center}
 }
 @media(prefers-reduced-motion:no-preference){
