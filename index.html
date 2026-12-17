@@ -226,8 +226,8 @@ footer{background:#101216;color:white;padding:34px 0 28px} .footer-row{display:f
 <section class="founder about" id="about">
  <div class="container founder-grid">
   <div class="portrait reveal"><img width="1000" height="985" decoding="async" src="/images/dishi-bhomawat.jpg" alt="Dishi Bhomawat"></div>
-  <div class="founder-copy reveal" data-delay="1"><div class="kicker">About Us</div><h2>Dishi Bhomawat <span>| Founder and Senior Legal Counsel</span></h2><p>Dishi is a corporate and M&amp;A lawyer with over a decade of experience across London and Mumbai, including at Herbert Smith Freehills (now HSF Kramer) and Cyril Amarchand Mangaldas.</p><button type="button" id="bio-toggle" class="disclosure" aria-controls="career" aria-expanded="false" hidden>Full profile</button>
-    <div id="career"><p>She has advised sovereign wealth funds, private equity sponsors, institutional investors and multinational corporations on cross-border acquisitions, investments and joint ventures, including transactions valued at up to US$3.4 billion. Her experience spans energy transition, infrastructure, natural resources, healthcare and technology.</p><p>Dishi founded White Canvas to bring the rigour of international transactional practice to a more personal and commercially engaged model of legal advisory. White Canvas is built for businesses that need senior legal judgment and hands-on execution without the weight of a large mandate.</p><p>She is a graduate of National Law University, Jodhpur.</p></div>
+  <div class="founder-copy reveal" data-delay="1"><div class="kicker">About Us</div><h2>Dishi Bhomawat <span>| Founder and Senior Legal Counsel</span></h2><p>Dishi is a corporate and M&amp;A lawyer with over a decade of experience across London and Mumbai, including at Herbert Smith Freehills (now HSF Kramer) and Cyril Amarchand Mangaldas.</p>
+    <p>She has advised sovereign wealth funds, private equity sponsors, institutional investors and multinational corporations on cross-border acquisitions, investments and joint ventures, including transactions valued at up to US$3.4 billion. Her experience spans energy transition, infrastructure, natural resources, healthcare and technology.</p><p>Dishi founded White Canvas to bring the rigour of international transactional practice to a more personal and commercially engaged model of legal advisory. White Canvas is built for businesses that need senior legal judgment and hands-on execution without the weight of a large mandate.</p><p>She is a graduate of National Law University, Jodhpur.</p>
   </div>
  </div>
 </section>
@@ -296,12 +296,11 @@ footer{background:#101216;color:white;padding:34px 0 28px} .footer-row{display:f
 </section>
 <section class="contact" id="contact"><div class="contact-bg"></div><div class="container">
  <div class="reveal"><div class="kicker" style="color:var(--gold2)">Start a conversation</div><h2>A clearer decision begins here.</h2><p>Share the mandate, the pressure point and the timeline. The form prepares a concise enquiry and opens your email app.</p><div class="hero-actions"><a class="btn light" href="https://www.linkedin.com/in/dishi-bhomawat-5b761a86/" target="_blank" rel="noopener">View LinkedIn profile</a><button class="btn light" id="shareBottom">Share</button></div></div>
- <button type="button" id="enquire" aria-controls="mandateForm" class="disclosure" aria-expanded="false" hidden>Start an enquiry</button>
  <form class="form reveal" data-delay="1" id="mandateForm"><div class="form-row"><div class="field"><label for="name">Your name</label><input id="name" name="name" required placeholder="Name"></div><div class="field"><label for="organisation">Organisation</label><input id="organisation" name="organisation" placeholder="Company or fund"></div></div><div class="field"><label for="type">Mandate</label><select id="type" name="type"><option>Transaction or investment</option><option>India market entry</option><option>Strategic legal counsel</option><option>Fundraising readiness</option><option>Other</option></select></div><div class="field"><label for="brief">Brief</label><textarea id="brief" name="brief" required placeholder="What decision are you trying to make?"></textarea></div><button class="btn gold" type="submit">Prepare enquiry</button><p class="form-note">Email: hello@whitecanvasconsultancy.com</p></form>
  </div></section>
 </main>
 
-<div class="word closing" aria-label="White Canvas Consultancy"><div>White Canvas</div><small>Consultancy</small></div><footer><div class="container"><div class="footer-row"><nav class="footer-links" aria-label="Footer"><a href="#about">About Us</a><a href="#services">Services</a><a href="#process">How we work</a><a href="#contact">Contact</a></nav></div><div class="credits"><span>Business, legal and transaction advisory. Legal services led by qualified legal professionals.</span><span>Imagery: Pexels contributors Samkit Desai, Kien Tran, RDNE Stock Project and Digvijay Rajput.</span></div></div></footer>
+<div class="word closing" aria-label="White Canvas Consultancy"><div>White<br>Canvas</div><small>Consultancy</small></div><footer><div class="container"><div class="footer-row"><nav class="footer-links" aria-label="Footer"><a href="#about">About Us</a><a href="#services">Services</a><a href="#process">How we work</a><a href="#contact">Contact</a></nav></div><div class="credits"><span>Business, legal and transaction advisory. Legal services led by qualified legal professionals.</span><span>Imagery: Pexels contributors Samkit Desai, Kien Tran, RDNE Stock Project and Digvijay Rajput.</span></div></div></footer>
 
 <div class="drawer" id="drawer" aria-hidden="true"><div class="drawer-bg" data-close></div><aside class="drawer-panel"><button class="drawer-close" data-close aria-label="Close">×</button><div class="kicker">Service detail</div><h2 id="drawerTitle"></h2><p id="drawerText"></p><ul class="drawer-list" id="drawerList"></ul><a class="btn" href="#contact" data-close>Discuss this mandate</a></aside></div>
 <div class="toast" id="toast">Copied</div>
@@ -337,36 +336,13 @@ if (!reduceMotion.matches && 'IntersectionObserver' in window) {
   reveals.forEach(el=>io.observe(el));
 } else reveals.forEach(el=>el.classList.add('in'));
 
-const compact = matchMedia('(max-width: 760px)');
-function disclosure(buttonId, panelId, hash) {
-  const control = document.getElementById(buttonId);
-  const panel = document.getElementById(panelId);
-  function setOpen(open) {
-    control.setAttribute('aria-expanded',String(open));
-    panel.hidden = !open;
-    if (open) panel.classList.add('in');
-  }
-  function sync() {
-    control.hidden = !compact.matches;
-    const hasValues = panelId === 'mandateForm' && [...panel.querySelectorAll('input,textarea')].some(field => field.value);
-    setOpen(!compact.matches || location.hash === hash || hasValues);
-  }
-  control.onclick = () => setOpen(panel.hidden);
-  addEventListener('hashchange',()=>{ if(location.hash === hash) setOpen(true); });
-  document.querySelectorAll('a[href="'+hash+'"]').forEach(link=>link.addEventListener('click',()=>setOpen(true)));
-  compact.addEventListener('change',sync);
-  sync();
-}
-disclosure('bio-toggle','career','#career');
-disclosure('enquire','mandateForm','#contact');
-
 const serviceData={
  transactions:{title:'Transactions & Investments',text:'Senior support from first structure through negotiation and closing.',items:['M&A and strategic investments','Private equity and joint ventures','Diligence and risk mapping','Shareholder and business transfer arrangements','Negotiation and execution support']},
  entry:{title:'India Market Entry',text:'A practical route into India, built around ownership, regulation and execution.',items:['Investment and entity structure','Partner and market assessment','Regulatory risk review','Local operating roadmap','Specialist coordination where required']},
  counsel:{title:'Strategic Legal Counsel',text:'Commercially grounded legal judgment for decisions that do not fit a standard workstream.',items:['Governance and board matters','Founder and shareholder issues','Commercial contracts','Investor communication','External counsel management']},
  fundraise:{title:'Fundraising Readiness',text:'Prepare the company and management team before investor scrutiny begins.',items:['Corporate hygiene review','Data-room readiness','Diligence preparation','Risk and gap mapping','Term-sheet and investor Q&A support']}
 };
-const drawer=$('#drawer'); function openDrawer(key){const d=serviceData[key];$('#drawerTitle').textContent=d.title;$('#drawerText').textContent = compact.matches ? document.querySelector('[data-service="'+key+'"] p').textContent + ' ' + d.text : d.text;$('#drawerList').innerHTML=d.items.map(x=>`<li>${x}</li>`).join('');drawer.classList.add('open');drawer.setAttribute('aria-hidden','false');document.body.style.overflow='hidden'}
+const drawer=$('#drawer'); function openDrawer(key){const d=serviceData[key];$('#drawerTitle').textContent=d.title;$('#drawerText').textContent=d.text;$('#drawerList').innerHTML=d.items.map(x=>`<li>${x}</li>`).join('');drawer.classList.add('open');drawer.setAttribute('aria-hidden','false');document.body.style.overflow='hidden'}
 function closeDrawer(){drawer.classList.remove('open');drawer.setAttribute('aria-hidden','true');document.body.style.overflow=''}
 $$('.service').forEach(card=>{card.addEventListener('click',()=>openDrawer(card.dataset.service));card.addEventListener('mousemove',e=>{if(innerWidth<900 || reduceMotion.matches)return;const r=card.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;card.style.transform=`perspective(900px) rotateY(${x*3}deg) rotateX(${-y*3}deg) translateY(-3px)`});card.addEventListener('mouseleave',()=>card.style.transform='')});$$('[data-close]').forEach(x=>x.addEventListener('click',closeDrawer));addEventListener('keydown',e=>{if(e.key==='Escape')closeDrawer()});
 
